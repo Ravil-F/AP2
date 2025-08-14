@@ -1,0 +1,21 @@
+package animal;
+import animal.Omnivore;
+
+//class Dog
+public class Dog extends Animal implements Omnivore {
+    public Dog(String name, int age) {
+        super(name, age);
+    }
+
+    @Override
+    public String toString() {
+        return "Dog name = " + getName() +
+                ", age = " + getAge() +
+                ". " + hunt();
+    }
+
+    @Override
+    public String hunt() {
+        return "I can hunt for robbers";
+    }
+}
